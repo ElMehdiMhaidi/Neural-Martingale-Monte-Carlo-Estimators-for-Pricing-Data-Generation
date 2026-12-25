@@ -2,6 +2,7 @@
 
 **Variance reduction for exotic option pricing and synthetic training datasets**
 
+[**Public Home Page**](https://elmehdimhaidi.github.io/Neural-Martingale-Monte-Carlo-Estimators-for-Pricing-Data-Generation/)
 [**Research Paper**](https://elmehdimhaidi.github.io/Neural-Martingale-Monte-Carlo-Estimators-for-Pricing-Data-Generation/research-paper.html) · [**Interactive Pricing Data Lab**](https://elmehdimhaidi.github.io/Neural-Martingale-Monte-Carlo-Estimators-for-Pricing-Data-Generation/pricing-data-lab.html)
 
 ## Research objective
