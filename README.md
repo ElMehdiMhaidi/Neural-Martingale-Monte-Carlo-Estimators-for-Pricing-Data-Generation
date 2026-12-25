@@ -48,4 +48,4 @@ The browser-based lab extends the workflow to a stored calibrated local stochast
 
 **El Mehdi Mhaidi** — Master in Finance, emlyon business school · December 2026
 
-Research project for educational and analytical purposes. The repository provides the research paper and interactive lab, including its embedded calibrated numerical inputs and pre-trained weights; it is not a complete training-code release.
+Research project for educational and analytical purposes. The repository provides the research paper and interactive lab, including its embedded calibrated numerical inputs and pre-trained weights.
